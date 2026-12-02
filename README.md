@@ -1,31 +1,36 @@
 # ⚔️ YouTube Lightsaber Player (2026 update)
 
-[![Install with Stylus](https://img.shields.io/badge/Install%20with-Stylus-116b59)](https://raw.githubusercontent.com/premiumsmart/youtube-lightsaber-player/main/youtube-lightsaber-player.user.css)
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey)](LICENSE)
-
-Updated fork of **Star Wars | Youtube Lightsaber Player** by **Amavir**
-([userstyles.org #122170](https://userstyles.org/styles/122170/star-wars-youtube-lightsaber-player), 2016),
-fixed for the YouTube player as of December 2026.
-
-The progress bar, the volume slider and the quality badge next to the settings gear become glowing lightsabers.
-Every colour can be changed.
+<p align="center">
+  <a href="https://raw.githubusercontent.com/premiumsmart/youtube-lightsaber-player/main/youtube-lightsaber-player.user.css"><img alt="Install this version with Stylus" src="https://img.shields.io/badge/Install%20this%20version%20with%20Stylus-116b59?style=for-the-badge"></a>
+  <a href="#po-polsku"><img alt="Instrukcja po polsku" src="https://img.shields.io/badge/Instrukcja%20po%20polsku-dc143c?style=for-the-badge"></a>
+</p>
 
 ![The style on the 2026 YouTube player](docs/after.png)
 
 <sub>Rendered by the mock test: the player controls styled with YouTube's real player stylesheet.
 The gear icon is drawn by the test.</sub>
 
+Star Wars lightsabers on the YouTube player: the progress bar, the volume slider and the quality badge next to
+the settings gear glow like lightsabers, and every colour can be changed. An updated fork of the 2016 style
+by **Amavir**, fixed for the YouTube player as of December 2026.
+
 ## Install
 
-1. Install [Stylus](https://github.com/openstyles/stylus) (Chrome, Edge, Opera, Firefox).
-2. Click **Install with Stylus** above. Stylus opens its install page: keep **Check for updates** ticked
-   and click **Install style**.
-3. Stylus remembers where the style came from: it checks this repository for new versions (by default once
-   a day) and installs them. To check sooner, use the update check in the Stylus manager.
+1. Install the **Stylus** extension:
+   [Chrome, Edge, Opera](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
+   or [Firefox](https://addons.mozilla.org/firefox/addon/styl-us/).
+2. Open the style file
+   **[youtube-lightsaber-player.user.css](https://raw.githubusercontent.com/premiumsmart/youtube-lightsaber-player/main/youtube-lightsaber-player.user.css)**
+   (or click the green button above). Stylus opens its install page.
+3. Keep **Check for updates** ticked and click **Install style**.
 
-Already have the original (from userstyles.org or the USO Archive)? It does not turn into this version
-by itself, because Stylus treats it as a separate style. Install this one, then delete the original
-in Stylus, otherwise both run at once.
+Done. Stylus updates the style from this repository by itself (by default it checks once a day).
+
+> [!IMPORTANT]
+> Install this version from the link above, not the original from userstyles.org. The original is the
+> 2016 version: it is partly broken on the new player and never turns into this version, because Stylus
+> treats them as two separate styles. Already have the original? Delete it in Stylus after installing
+> this one, otherwise both run at once.
 
 ## What the 2026 update fixes
 
@@ -74,7 +79,7 @@ fix the style, raise `@version` and commit. Stylus treats a higher `@version` as
 
 ## Credits and license
 
-- Original style: **Amavir**,
+- Original style (2016): **Amavir**,
   [userstyles.org/styles/122170](https://userstyles.org/styles/122170/star-wars-youtube-lightsaber-player),
   archived copy in the [USO Archive](https://uso.kkx.one/style/122170).
 - 2026 update: [premiumsmart](https://github.com/premiumsmart).
@@ -83,18 +88,36 @@ fix the style, raise `@version` and commit. Stylus treats a higher `@version` as
 
 Star Wars is a trademark of Lucasfilm Ltd. This project is not affiliated with Lucasfilm, Disney or YouTube.
 
-## 🇵🇱 Po polsku
+## Po polsku
 
 Zaktualizowany fork stylu **Star Wars | Youtube Lightsaber Player** (autor: Amavir, 2016), poprawiony pod
 odtwarzacz YouTube z grudnia 2026. Pasek postępu, suwak głośności i znaczek jakości przy zębatce wyglądają
 jak świecące miecze świetlne, a kolory da się zmienić.
 
-**Instalacja:** zainstaluj [Stylus](https://github.com/openstyles/stylus), kliknij **Install with Stylus**
-na górze strony, zostaw zaznaczone „Sprawdź aktualizacje” i kliknij „Zainstaluj styl”. Stylus zapamięta,
-skąd jest styl, i sam pobierze z tego repozytorium nowe wersje (domyślnie sprawdza raz na dobę).
+### Instalacja
 
-**Masz oryginał** (z userstyles.org albo z archiwum USO)? Nie zamieni się on sam w tę wersję, bo dla Stylusa
-to osobny styl. Zainstaluj tę wersję, a oryginał usuń w Stylusie, inaczej będą działać oba naraz.
+1. Zainstaluj rozszerzenie **Stylus**:
+   [Chrome, Edge, Opera](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
+   albo [Firefox](https://addons.mozilla.org/firefox/addon/styl-us/).
+2. Otwórz plik stylu
+   **[youtube-lightsaber-player.user.css](https://raw.githubusercontent.com/premiumsmart/youtube-lightsaber-player/main/youtube-lightsaber-player.user.css)**
+   (albo kliknij zielony przycisk na górze strony). Stylus otworzy swoją stronę instalacji.
+3. Zostaw zaznaczone **„Sprawdź aktualizacje”** i kliknij **„Zainstaluj styl”**.
 
-**Poprawki 2026:** poświata paska postępu (nowy odtwarzacz ją ucinał), miecz przy zębatce także dla znaczków
-HDR i „1080p Premium”, miecz zamiast małego klocka na pełnym ekranie i ciągły miecz głośności na pełnym ekranie.
+Gotowe. Nowe wersje Stylus pobierze sam z tego repozytorium (domyślnie sprawdza raz na dobę).
+
+> [!IMPORTANT]
+> Instaluj tę wersję z linku powyżej, a nie oryginał z userstyles.org. Oryginał to wersja z 2016 roku:
+> na nowym odtwarzaczu działa tylko częściowo i nigdy nie zmieni się w tę wersję, bo dla Stylusa to dwa
+> osobne style. Masz już oryginał? Po instalacji tej wersji usuń go w Stylusie, inaczej będą działać oba naraz.
+
+### Co poprawia aktualizacja 2026
+
+- poświata paska postępu (nowy odtwarzacz ją ucinał),
+- miecz przy zębatce także dla znaczków HDR i „1080p Premium”,
+- na pełnym ekranie miecz przy zębatce zamiast małego czerwonego klocka w rogu,
+- ciągły miecz głośności na pełnym ekranie.
+
+### Kolory
+
+Kliknij ikonę Stylusa na YouTube, a potem zębatkę przy stylu.
