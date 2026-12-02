@@ -20,10 +20,12 @@ The gear icon is drawn by the test.</sub>
 1. Install [Stylus](https://github.com/openstyles/stylus) (Chrome, Edge, Opera, Firefox).
 2. Click **Install with Stylus** above. Stylus opens its install page: keep **Check for updates** ticked
    and click **Install style**.
-3. Stylus picks up new versions from this repository.
+3. Stylus remembers where the style came from: it checks this repository for new versions (by default once
+   a day) and installs them. To check sooner, use the update check in the Stylus manager.
 
-Already have the original from the USO Archive? Delete it in Stylus after installing this one,
-otherwise both run at once.
+Already have the original (from userstyles.org or the USO Archive)? It does not turn into this version
+by itself, because Stylus treats it as a separate style. Install this one, then delete the original
+in Stylus, otherwise both run at once.
 
 ## What the 2026 update fixes
 
@@ -88,8 +90,11 @@ odtwarzacz YouTube z grudnia 2026. Pasek postępu, suwak głośności i znaczek 
 jak świecące miecze świetlne, a kolory da się zmienić.
 
 **Instalacja:** zainstaluj [Stylus](https://github.com/openstyles/stylus), kliknij **Install with Stylus**
-na górze strony, zostaw zaznaczone „Sprawdź aktualizacje” i kliknij „Zainstaluj styl”. Nowe wersje Stylus
-pobierze sam z tego repozytorium. Jeśli masz starą wersję z archiwum USO, usuń ją w Stylusie.
+na górze strony, zostaw zaznaczone „Sprawdź aktualizacje” i kliknij „Zainstaluj styl”. Stylus zapamięta,
+skąd jest styl, i sam pobierze z tego repozytorium nowe wersje (domyślnie sprawdza raz na dobę).
+
+**Masz oryginał** (z userstyles.org albo z archiwum USO)? Nie zamieni się on sam w tę wersję, bo dla Stylusa
+to osobny styl. Zainstaluj tę wersję, a oryginał usuń w Stylusie, inaczej będą działać oba naraz.
 
 **Poprawki 2026:** poświata paska postępu (nowy odtwarzacz ją ucinał), miecz przy zębatce także dla znaczków
 HDR i „1080p Premium”, miecz zamiast małego klocka na pełnym ekranie i ciągły miecz głośności na pełnym ekranie.
