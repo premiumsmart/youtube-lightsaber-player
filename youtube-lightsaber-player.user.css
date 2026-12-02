@@ -1,10 +1,13 @@
 /* ==UserStyle==
 @name         Star Wars | Youtube Lightsaber Player
-@namespace    USO Archive
-@author       Amavir
+@namespace    github.com/premiumsmart/youtube-lightsaber-player
+@author       Amavir (original, 2016), premiumsmart (2026 update)
 @description  If you've always dreamt of mastering The Force, well this will not help you. However, if you want to have some discrete but beautiful style modifications for your YouTube player, to watch Star Wars: The Last Jedi trailers, you're on the right side of the Internet!   Wait, do you prefer Mace Windu's fancy purple lightsaber? No problem! Just use the settings below to customise your style! 2026 update: works with the new YouTube player (progress bar glow, HDR and Premium quality badges, fullscreen).
 @version      20261202.1.0
 @license      CC-BY-SA-4.0
+@homepageURL  https://github.com/premiumsmart/youtube-lightsaber-player
+@supportURL   https://github.com/premiumsmart/youtube-lightsaber-player/issues
+@updateURL    https://raw.githubusercontent.com/premiumsmart/youtube-lightsaber-player/main/youtube-lightsaber-player.user.css
 @preprocessor uso
 @advanced color color_progbar "Video progress bar color" #5099FF
 @advanced color color_vol "Volume slider" #ED0000
