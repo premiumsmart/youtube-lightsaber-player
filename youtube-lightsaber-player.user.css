@@ -2,8 +2,8 @@
 @name         Star Wars | Youtube Lightsaber Player
 @namespace    USO Archive
 @author       Amavir
-@description  If you've always dreamt of mastering The Force, well this will not help you. However, if you want to have some discrete but beautiful style modifications for your YouTube player, to watch Star Wars: The Last Jedi trailers, you're on the right side of the Internet!   Wait, do you prefer Mace Windu's fancy purple lightsaber? No problem! Just use the settings below to customise your style!
-@version      20161217.22.38
+@description  If you've always dreamt of mastering The Force, well this will not help you. However, if you want to have some discrete but beautiful style modifications for your YouTube player, to watch Star Wars: The Last Jedi trailers, you're on the right side of the Internet!   Wait, do you prefer Mace Windu's fancy purple lightsaber? No problem! Just use the settings below to customise your style! 2026 update: works with the new YouTube player (progress bar glow, HDR and Premium quality badges, fullscreen).
+@version      20261202.1.0
 @license      CC-BY-SA-4.0
 @preprocessor uso
 @advanced color color_progbar "Video progress bar color" #5099FF
@@ -209,6 +209,52 @@
 	-ms-transform:rotateY(180deg) translateY(-9px);
 	-webkit-transform:rotateY(180deg) translateY(-9px);
 	transform:rotateY(180deg) translateY(-9px);
+}
+
+/* ===== 2026 update: new YouTube player ("delhi" look) ===== */
+
+/* 1. The new player clips the progress bar (overflow: hidden), which hid the saber glow. */
+.ytp-delhi-modern .ytp-progress-list {
+   overflow: visible !important;
+}
+
+/* 2. HDR and "1080p Premium" (hbr) quality badges become a saber next to the settings gear too, like HD and 4K. */
+.ytp-settings-button.ytp-hdr-quality-badge::after, .ytp-settings-button.ytp-hbr-quality-badge::after {
+   width:3px;
+   height:/*[[cog_badge]]*/px;
+   top:8px;
+   right:17px;
+   padding:0;
+   background: linear-gradient(to right, /*[[color_hd]]*/ 0%,#ffffff 24%,#ffffff 65%,/*[[color_hd]]*/ 100%) !important;
+   box-shadow: 0px 0px 10px /*[[color_hd]]*/, 0px 0px 10px /*[[color_hd]]*/, 0px 0px 10px /*[[color_hd]]*/ !important;
+   content:'' !important;
+}
+
+/* 3. Fullscreen: a saber next to the gear instead of a small badge (the new player has its own, more specific rules here). */
+.ytp-big-mode .ytp-settings-button.ytp-hdr-quality-badge::after, .ytp-big-mode .ytp-settings-button.ytp-hbr-quality-badge::after,
+.ytp-delhi-modern.ytp-big-mode .ytp-settings-button.ytp-hd-quality-badge::after, .ytp-delhi-modern.ytp-big-mode .ytp-settings-button.ytp-4k-quality-badge::after,
+.ytp-delhi-modern.ytp-big-mode .ytp-settings-button.ytp-5k-quality-badge::after, .ytp-delhi-modern.ytp-big-mode .ytp-settings-button.ytp-8k-quality-badge::after,
+.ytp-delhi-modern.ytp-big-mode .ytp-settings-button.ytp-hdr-quality-badge::after, .ytp-delhi-modern.ytp-big-mode .ytp-settings-button.ytp-hbr-quality-badge::after,
+.ytp-delhi-modern.ytp-big-mode .ytp-settings-button.ytp-3d-badge::after {
+   width:3px;
+   height: calc(/*[[cog_badge]]*/px*1.4);
+   top:10px;
+   right:23px;
+   padding:0;
+   content:'' !important;
+}
+
+/* 4. The volume saber always runs from the left edge of the slider to the handle (in fullscreen the slider is wider
+      and the old style left a gap there). The slider itself clips the excess (overflow: hidden). */
+.ytp-volume-slider-handle::after, .ytp-big-mode .ytp-volume-slider-handle::after {
+   left:0;
+   width:100px;
+   margin-left:-100px;
+}
+.ytp-big-mode.ytp-delhi-horizontal-volume-controls .ytp-volume-slider-handle {
+   width:4px;
+   height:22px;
+   margin-top:-11px;
 }
 
 }
