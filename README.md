@@ -7,11 +7,10 @@
 
 ![The style on the 2026 YouTube player](docs/after.png)
 
-<sub>Rendered by the mock test: the player controls styled with YouTube's real player stylesheet.
-The gear icon is drawn by the test.</sub>
+<sub>Preview rendered by the mock test with YouTube's current player stylesheet.</sub>
 
 Star Wars lightsabers on the YouTube player: the progress bar, the volume slider and the quality badge next to
-the settings gear glow like lightsabers, and every colour can be changed. An updated fork of the 2016 style
+the settings gear glow like lightsabers, and every color can be changed. An updated fork of the 2016 style
 by **Amavir**, fixed for the YouTube player as of December 2026.
 
 ## Install
@@ -61,7 +60,7 @@ Open the Stylus popup on YouTube and click the gear next to the style.
 | Checked item | `#5099FF` |
 | Unchecked item | `#ED0000` |
 | HD settings gear display | `#ED0000` |
-| HD settings gear display size | Long (40 px), Short (20 px) |
+| HD settings gear display size | Long (40 px); the other choice is Short (20 px) |
 
 ## Testing
 
@@ -70,8 +69,8 @@ without the 2026 block, saves screenshots and checks the computed styles (progre
 volume saber, fullscreen).
 
 ```sh
-npm i -g playwright && npx playwright install chromium   # once
-node test/mockup-test.cjs                                  # downloads the current www-player.css
+npm i -g playwright && playwright install chromium   # once
+node test/mockup-test.cjs                            # downloads the current www-player.css
 ```
 
 When YouTube changes the player again: run the test, compare the screenshots in `test/output/`,
@@ -118,6 +117,7 @@ Gotowe. Nowe wersje Stylus pobierze sam z tego repozytorium (domyślnie sprawdza
 - na pełnym ekranie miecz przy zębatce zamiast małego czerwonego klocka w rogu,
 - ciągły miecz głośności na pełnym ekranie.
 
-### Kolory
+### Kolory i rozmiar
 
-Kliknij ikonę Stylusa na YouTube, a potem zębatkę przy stylu.
+Kliknij ikonę Stylusa na YouTube, a potem zębatkę przy stylu. Zmienisz tam kolory mieczy i długość mieczyka
+przy zębatce (40 albo 20 px).
